@@ -20,7 +20,7 @@
         value_enum:
           populated_from: phv00159773
           value_mappings:
-            '1': 8TH_GRADE_OR_LESS
+            '1': HIGH_SCHOOL_NO_DIPLOMA
             '2': HIGH_SCHOOL_NO_DIPLOMA
             '3': HIGH_SCHOOL_GRADUATE_GED
             '4': SOME_COLLEGE_OR_TECH_NO_DEGREE
